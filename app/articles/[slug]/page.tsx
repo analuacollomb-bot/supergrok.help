@@ -125,6 +125,7 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
                   <Clock3 className="h-4 w-4" aria-hidden="true" />
                   阅读时间：约 {readingMinutes} 分钟
                 </span>
+                <span>作者：SuperGrok Help 编辑组</span>
               </div>
             </div>
           </div>

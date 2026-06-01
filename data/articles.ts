@@ -1,3 +1,5 @@
+import { articleCopies } from "@/data/article-copy";
+
 export type ArticleFAQ = {
   question: string;
   answer: string;
@@ -595,8 +597,8 @@ const articleSeeds: ArticleSeed[] = [
 
 export const articles: Article[] = articleSeeds.map((seed) => ({
   ...seed,
-  content: buildContent(seed),
-  faqs: buildFaqs(seed),
+  content: articleCopies[seed.slug]?.content ?? buildContent(seed),
+  faqs: articleCopies[seed.slug]?.faqs ?? buildFaqs(seed),
 }));
 
 export function getArticleBySlug(slug: string) {
