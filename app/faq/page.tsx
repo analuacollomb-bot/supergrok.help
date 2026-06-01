@@ -75,7 +75,7 @@ export default function FAQPage() {
               常见问题
             </div>
             <h1 className="mt-5 text-4xl font-black leading-tight sm:text-5xl">Grok / SuperGrok 常见问题 FAQ</h1>
-            <p className="mt-5 text-lg leading-8 text-sky-100/82">
+            <p className="mt-5 text-lg leading-8 text-sky-100">
               围绕购买、国内使用、登录、账号安全、发货、售后和中文体验，整理新手最常见的问题。
             </p>
           </div>

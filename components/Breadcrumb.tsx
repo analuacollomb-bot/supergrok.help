@@ -7,7 +7,7 @@ type BreadcrumbItem = {
 
 export default function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
   return (
-    <nav className="text-sm text-sky-100/70" aria-label="面包屑导航">
+    <nav className="text-sm font-medium text-sky-100/80" aria-label="面包屑导航">
       <ol className="flex flex-wrap items-center gap-2">
         <li>
           <Link href="/" className="hover:text-white">

@@ -73,7 +73,7 @@ export default function SuperGrokPage() {
               SuperGrok 教程
             </div>
             <h1 className="mt-5 text-4xl font-black leading-tight sm:text-5xl">SuperGrok 是什么？国内用户购买与使用说明</h1>
-            <p className="mt-5 text-lg leading-8 text-sky-100/82">
+            <p className="mt-5 text-lg leading-8 text-sky-100">
               SuperGrok 更适合高频使用 Grok 的用户。购买前建议先看清能力差异、账号类型、使用频率和售后边界，再决定是否前往服务站下单。
             </p>
           </div>

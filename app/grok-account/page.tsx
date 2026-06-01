@@ -64,7 +64,7 @@ export default function GrokAccountPage() {
               账号服务说明
             </div>
             <h1 className="mt-5 text-4xl font-black leading-tight sm:text-5xl">Grok 账号服务介绍</h1>
-            <p className="mt-5 text-lg leading-8 text-sky-100/82">
+            <p className="mt-5 text-lg leading-8 text-sky-100">
               这里重点说明账号服务适合什么人、独享账号如何理解、购买后如何登录使用，以及遇到问题时怎样准备售后材料。
             </p>
           </div>

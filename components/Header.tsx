@@ -5,7 +5,7 @@ import { navItems, siteConfig } from "@/config/site";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 border-b border-sky-400/20 bg-[#06111f]/88 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-sky-400/25 bg-[#06111f]/95 backdrop-blur-xl">
       <div className="container-page flex min-h-[72px] items-center justify-between gap-4 py-3">
         <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="SuperGrok Help 首页">
           <span className="relative h-11 w-11 overflow-hidden rounded-full border border-sky-300/50 shadow-[0_0_28px_rgba(59,163,255,0.42)]">
@@ -29,7 +29,7 @@ export default function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="rounded-full px-4 py-2 text-sm font-semibold text-sky-100/82 transition hover:bg-sky-400/10 hover:text-white"
+              className="rounded-full px-4 py-2 text-sm font-semibold text-sky-100 transition hover:bg-sky-400/20 hover:text-white"
             >
               {item.label}
             </Link>
@@ -52,7 +52,7 @@ export default function Header() {
           <Link
             key={item.href}
             href={item.href}
-            className="shrink-0 rounded-full border border-sky-300/20 bg-white/8 px-3 py-2 text-sm font-semibold text-sky-100"
+            className="shrink-0 rounded-full border border-sky-300/20 bg-white/10 px-3 py-2 text-sm font-semibold text-sky-100"
           >
             {item.label}
           </Link>

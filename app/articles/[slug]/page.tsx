@@ -114,8 +114,8 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
                 {article.category}
               </span>
               <h1 className="mt-5 text-4xl font-black leading-tight sm:text-5xl">{article.title}</h1>
-              <p className="mt-5 max-w-3xl text-lg leading-8 text-sky-100/82">{article.excerpt}</p>
-              <div className="mt-5 flex flex-wrap items-center gap-4 text-sm text-sky-100/72">
+              <p className="mt-5 max-w-3xl text-lg leading-8 text-sky-100">{article.excerpt}</p>
+              <div className="mt-5 flex flex-wrap items-center gap-4 text-sm font-medium text-sky-100/80">
                 <span className="inline-flex items-center gap-2">
                   <CalendarDays className="h-4 w-4" aria-hidden="true" />
                   更新时间：

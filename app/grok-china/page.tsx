@@ -32,7 +32,7 @@ export default function GrokChinaPage() {
               国内使用指南
             </div>
             <h1 className="mt-5 text-4xl font-black leading-tight sm:text-5xl">Grok 国内怎么使用？账号、登录、访问与付款教程</h1>
-            <p className="mt-5 text-lg leading-8 text-sky-100/82">
+            <p className="mt-5 text-lg leading-8 text-sky-100">
               国内用户使用 Grok 时，问题往往不只在某一个环节。账号、访问、登录、付款、会员状态和售后材料都需要按顺序确认。
             </p>
           </div>

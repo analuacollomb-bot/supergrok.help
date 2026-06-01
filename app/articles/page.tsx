@@ -27,7 +27,7 @@ export default function ArticlesPage() {
               教程文章
             </div>
             <h1 className="mt-5 text-4xl font-black leading-tight sm:text-5xl">Grok / SuperGrok 教程文章</h1>
-            <p className="mt-5 text-lg leading-8 text-sky-100/82">
+            <p className="mt-5 text-lg leading-8 text-sky-100">
               按国内用户常见搜索需求整理 30 篇教程，适合从账号、登录、购买、付款、功能和使用场景逐步了解。
             </p>
           </div>

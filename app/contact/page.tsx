@@ -25,7 +25,7 @@ export default function ContactPage() {
               联系客服
             </div>
             <h1 className="mt-5 text-4xl font-black leading-tight sm:text-5xl">联系客服与售后说明</h1>
-            <p className="mt-5 text-lg leading-8 text-sky-100/82">
+            <p className="mt-5 text-lg leading-8 text-sky-100">
               如果你需要购买 Grok / SuperGrok 账号服务，请前往超哥 AI 服务查看商品说明。售后问题请提前准备订单号、邮箱和截图。
             </p>
           </div>
