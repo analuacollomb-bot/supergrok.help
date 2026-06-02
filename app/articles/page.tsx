@@ -7,7 +7,7 @@ import { articles } from "@/data/articles";
 export const metadata: Metadata = {
   title: "Grok / SuperGrok 教程文章列表",
   description:
-    "浏览 30 篇 Grok / SuperGrok 中文 SEO 教程，覆盖国内使用、购买开通、账号服务、登录付款、功能对比和提示词入门。",
+    "浏览 100 篇 Grok / SuperGrok 中文 SEO 教程，覆盖国内使用、购买开通、账号服务、登录付款、功能对比和提示词入门。",
   alternates: {
     canonical: "/articles",
   },
@@ -28,7 +28,7 @@ export default function ArticlesPage() {
             </div>
             <h1 className="mt-5 text-4xl font-black leading-tight sm:text-5xl">Grok / SuperGrok 教程文章</h1>
             <p className="mt-5 text-lg leading-8 text-sky-100">
-              按国内用户常见搜索需求整理 30 篇教程，适合从账号、登录、购买、付款、功能和使用场景逐步了解。
+              按国内用户常见搜索需求整理 100 篇教程，适合从账号、登录、购买、付款、功能和使用场景逐步了解。
             </p>
           </div>
         </div>
