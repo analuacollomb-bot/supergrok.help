@@ -1,5 +1,6 @@
 import { articleCopies } from "@/data/article-copy";
 import { keywordArticles } from "@/data/keyword-articles";
+import { megaArticles } from "@/data/mega-articles";
 
 export type ArticleFAQ = {
   question: string;
@@ -602,7 +603,7 @@ const baseArticles: Article[] = articleSeeds.map((seed) => ({
   faqs: articleCopies[seed.slug]?.faqs ?? buildFaqs(seed),
 }));
 
-export const articles: Article[] = [...baseArticles, ...keywordArticles];
+export const articles: Article[] = [...baseArticles, ...keywordArticles, ...megaArticles];
 
 export function getArticleBySlug(slug: string) {
   return articles.find((article) => article.slug === slug);
